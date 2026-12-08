@@ -37,4 +37,5 @@ jobs:
         with:
           target_branch: output
           build_dir: dist
+          github_token: ${{ secrets.GITHUB_TOKEN }}
           commit_message: "chore: update contribution snake"
