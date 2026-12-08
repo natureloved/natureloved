@@ -39,3 +39,5 @@ jobs:
           build_dir: dist
           github_token: ${{ secrets.GITHUB_TOKEN }}
           commit_message: "chore: update contribution snake"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
